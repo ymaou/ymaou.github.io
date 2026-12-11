@@ -10,17 +10,18 @@ arbitration, and legal informatics.
 
 ## Pages
 
-- [About](https://yiolantimaou.com/): biography, selected publications and upcoming talks, education,
-  and bar admissions.
+- [About](https://yiolantimaou.com/): biography, selected publications, education, professional
+  qualifications, and memberships and affiliations.
 - [Research](https://yiolantimaou.com/research/): five research fields, each with a background and its
   ongoing projects.
-- [Publications and Talks](https://yiolantimaou.com/publications/): four publications, and conference
-  presentations grouped by year.
-- [Talks](https://yiolantimaou.com/talks/): conference presentations and policy engagement.
+- [Publications](https://yiolantimaou.com/publications/): journal articles and book chapters, working
+  papers, and conference proceedings.
+- [Talks](https://yiolantimaou.com/talks/): upcoming talks, conference presentations selected through
+  calls for papers, and invited talks and panels.
 - [Teaching](https://yiolantimaou.com/teaching/): courses at the University of Nicosia School of Law,
   taught in English and Greek.
-- [Contact](https://yiolantimaou.com/contact/): email, and an invitation to prospective supervisors and
-  collaborators.
+- [Contact](https://yiolantimaou.com/contact/): email, and an invitation to get in touch, including about
+  collaborations.
 
 ## Elsewhere
 
