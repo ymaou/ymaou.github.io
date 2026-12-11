@@ -397,7 +397,7 @@
   .field-title + .field-sub { margin-top: 0; }
 
   /* everything under a sub-heading steps in from it */
-  .field > p, .field > .strands, .field > .projects { margin-left: 1.5rem; }
+  .field > .projects { margin-left: 1.5rem; }
 
   /* the strands of current research: the same dash list as the terms on Teaching */
   .strands { list-style: none; margin: -.2rem 0 .68rem; padding: 0; max-width: 44rem; }
@@ -426,7 +426,7 @@
   .projects li { margin: 0 0 1.55rem; padding: 0; }
   .projects li:last-child { margin-bottom: 0; }
 
-  .project-title { margin: 0; font-size: .97rem; font-weight: 600; line-height: 1.35; }
+  .project-title { margin: 0; font-size: .83rem; font-weight: 600; line-height: 1.5; }
   /* the bracketed kind and status: runs on after the title, wrapping only if it must */
   .project-title .status { font-weight: 400; font-size: .83rem; }
 
@@ -607,6 +607,13 @@
      one left edge, nothing bold */
   .see-more + .works .work-cite { padding-left: 0; text-indent: 0; font-weight: 400; }
   .see-more + .works .work-cite .title { font-weight: 400; }
+
+  /* Research: a row of links to the five fields, above the intro */
+  .jump-links { list-style: none; margin: -.4rem 0 2.2rem; padding: 0; font-size: .97rem; line-height: 1.75; }
+  /* a thin rule between the list and the first field, as between the fields themselves */
+  .jump-links + .field { border-top: 1px solid var(--rule); padding-top: 1.9rem; }
+  .jump-links a { color: var(--muted); }
+  .jump-links a:hover { color: var(--ink); text-decoration: none; }
 </style>
 </head>
 <body>
@@ -626,18 +633,25 @@
   </header>
 
   <section class="section page-intro">
-    <h2 class="section-title">Research</h2>
+    <h2 class="section-title">Research background</h2>
     <div class="lede">
-      <p>My primary fields of research are private international law and AI in judicial decision-making. I also conduct research in civil procedure, international commercial arbitration and legal informatics.</p>
-      <p>My work is primarily doctrinal and comparative. I often draw on post-colonial perspectives, shaped by the experiences of my home country, Cyprus (a small, mixed jurisdiction with a colonial past). More recently, I have also begun working with empirical and computational methods.</p>
+      <p>My academic research started in private international law, growing out of the doctrinal questions I encountered in my cross-border civil and commercial litigation practice in Cyprus. As an advocate working on jurisdictional challenges, cross-border enforcement and cases requiring the application of foreign law, I was always intrigued to discover doctrinal inconsistencies and unusual patterns in the implementation of international instruments. My research often draws on these curiosities. I like to approach questions from a comparative perspective, especially within the common law, and also through the lens of legal transplants in small and post-colonial jurisdictions.</p>
+      <p>More recently, my work has expanded into the incorporation of AI in judicial decision-making. I have researched judicial AI through three lenses (technical competence, social acceptability and legitimacy) in the context of applications for research funding. This has included research design and literature reviews. I like to approach judicial AI questions from an epistemological perspective, and I am currently looking at theories of the delegability of judicial reasoning and at how AI may interfere with judicial independence.</p>
+      <p>I have also experimented with empirical legal analysis and computational studies of judicial AI (more on these below).</p>
     </div>
   </section>
 
   <section class="section">
-    <h2 class="section-title">Areas of research</h2>
-    <div class="field">
-      <h3 class="field-title">Private international law<span class="rank">(primary)</span></h3>
-      <h4 class="field-sub">Background</h4>
+    <h2 class="section-title">Research areas</h2>
+    <ul class="jump-links">
+      <li><a href="#private-international-law">Private international law</a></li>
+      <li><a href="#judicial-decision-making-and-artificial-intelligence">Judicial decision-making and artificial intelligence</a></li>
+      <li><a href="#civil-procedure-and-comparative-procedural-law">Civil procedure and comparative procedural law</a></li>
+      <li><a href="#legal-informatics-and-free-access-to-law">Legal informatics and free access to law</a></li>
+      <li><a href="#international-commercial-arbitration">International commercial arbitration</a></li>
+    </ul>
+    <div class="field" id="private-international-law">
+      <h3 class="field-title">Private international law</h3>
       <p>I studied US conflict of laws under Professor Linda J. Silberman at NYU School of Law, and, thereafter, spent five years practising in the field, mainly under the European Regulations. I have also been teaching private international law at the University of Nicosia since 2024.</p>
       <p>My current research is in:</p>
       <ul class="strands">
@@ -645,105 +659,86 @@
         <li>the gaps within the Cypriot conflicts framework and the case for codification; and</li>
         <li>the conflicts-related performance and blind spots of LLM tools used for legal advice and judicial decision-making.</li>
       </ul>
-      <h4 class="field-sub">Ongoing projects</h4>
+      <h4 class="field-sub">Ongoing research</h4>
       <ul class="projects">
       <li>
         <p class="project-title">‘To Trust or Not to Trust? AI-Assisted Judgments and the Future of Mutual Trust under Brussels Ia’ <span class="status">(accepted for presentation at the <a href="https://www.ema.uzh.ch/en/register/journal-of-private-international-law-conference.html?group=9ddebae3-d055-42cb-bbbe-e8a7f8537739#registration">11th JPIL Conference</a>, April 2027, co-authored paper in preparation)</span></p>
-        <p class="project-note">Our paper asks what becomes of mutual trust when AI-assisted judgments circulate across the Union free of exequatur. It is the second paper in our line of research on the interaction between the existing European private international law instruments and AI. Our first paper is forthcoming in the <em>Journal of Private International Law</em>, and was presented at the JPIL’s 20th Anniversary Conference at UCL, in September 2025.</p>
+        <p class="project-note">Our paper asks what becomes of mutual trust when AI-assisted judgments circulate across the Union free of exequatur. It is the second paper in our line of research on the interaction between the existing European private international law instruments and AI. Our first paper, on Brussels Ia’s jurisdictional rules in AI-related cross-border disputes, was presented at the JPIL’s 20th Anniversary Conference at UCL, in September 2025.</p>
       </li>
       <li>
-        <p class="project-title">Cypriot Private International Law <span class="status">(commentary with five co-authors, Hippasus Publishing, in preparation)</span></p>
-        <p class="project-note">I am part of a team of six authors writing the first scholarly commentary on Cypriot private international law, in Greek. Our work covers the European Regulations, the residual Cypriot common law, and arbitration. It will be published by Hippasus Publishing, and is expected in 2027.</p>
-      </li>
-      <li>
-        <p class="project-title">‘The Achilles Heel of Rome II: Article&nbsp;5, “Marketing”, and Digital Products’ <span class="status">(presented at the <a href="https://www.unic.ac.cy/rome-ii-and-digital-products-at-the-2nd-riga-private-international-law-conference/">2nd Riga PIL Conference</a>, June 2026, working paper available on <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7607278">SSRN</a>)</span></p>
-        <p class="project-note">In this work, I examine whether the product liability rule in Article&nbsp;5 of Rome II, with its connecting factor of marketing, can accommodate digital products.</p>
-      </li>
-      <li>
-        <p class="project-title">EAPIL Young Research Network <a href="https://eapil.org/2026/01/16/eapil-yrn-5th-research-project-updates-and-intermediate-meeting-report/">5th Research Project</a> <span class="status">(co-authored book chapter, forthcoming)</span></p>
-        <p class="project-note">An ongoing project of EAPIL’s Young Research Network, examining the rules on the law applicable to privacy and personality rights across twenty-three jurisdictions. As one of the two National Rapporteurs for Cyprus, I co-wrote the national report and presented the comparative findings at the EAPIL YRN Conference at the University of Luxembourg in March 2026. The report will appear as a chapter in the project volume, published by Edward Elgar in its EAPIL Series.</p>
+        <p class="project-title">Cypriot Private International Law <span class="status">(co-authored book, with K&nbsp;Dionysiou, N&nbsp;Kyriakides, N&nbsp;Mouttotos, P&nbsp;Panayides and C&nbsp;Rokas, Hippasus Publishing, expected 2027)</span></p>
+        <p class="project-note">I am part of a team of six academics and practitioners preparing the first scholarly commentary on Cypriot private international law, in Greek. It covers the European Regulations, the residual Cypriot common law and arbitration. I am writing the chapters on jurisdiction under Brussels Ia and on Rome II.</p>
       </li>
       </ul>
     </div>
-    <div class="field">
-      <h3 class="field-title">Judicial decision-making and artificial intelligence<span class="rank">(primary)</span></h3>
-      <h4 class="field-sub">Background</h4>
-      <p>I came to this field through my prior work in judicial analytics. In 2023 I conducted a self-directed study of its potential as a tool for the evaluation of judges in Cyprus, which I presented at the Procedural Law Unit’s 3rd Annual Symposium and published in the symposium volume.</p>
-      <p>My current work is on LLMs in judicial decision-making, with active lines of research on:</p>
+    <div class="field" id="judicial-decision-making-and-artificial-intelligence">
+      <h3 class="field-title">Judicial decision-making and artificial intelligence</h3>
+      <p>I have been interested in judicial AI since 2023, when I studied the potential of judicial analytics as a tool for the evaluation of judges in Cyprus. My current work is on LLMs in judicial decision-making, and I am particularly interested in:</p>
       <ul class="strands">
         <li>the institutional conditions under which AI-assisted adjudication can be reconciled with judicial independence, accountability and procedural fairness;</li>
         <li>human oversight models for the judge–LLM interaction; and</li>
-        <li>the performance of LLMs on legal reasoning tasks, particularly in multilingual and multi-jurisdictional settings and on problems of private international law.</li>
+        <li>the delegability of judicial reasoning, and the role of court administration in safeguarding judicial thinking.</li>
       </ul>
-      <h4 class="field-sub">Ongoing projects</h4>
+      <h4 class="field-sub">Ongoing research</h4>
       <ul class="projects">
       <li>
-        <p class="project-title">‘Blind Spot by Design: Legal Triage Chatbots and the Conflicts Dimension of EU Employment Disputes’ <span class="status">(accepted for presentation at the IDEA Project Final Conference, October 2026, paper in preparation)</span></p>
-        <p class="project-note">Party-facing legal triage chatbots are built for one jurisdiction at a time, which leaves them with a private international law blind spot. In this work I trace that blind spot and set out design specifications for a tool that detects the cross-border element unprompted.</p>
+        <p class="project-title">Research programme on AI-assisted adjudication in civil justice <span class="status">(Procedural Law Unit, funding application under evaluation)</span></p>
+        <p class="project-note">I lead the Procedural Law Unit’s team in designing a multi-year research programme on AI-assisted decision-making in civil procedure. I am responsible for the research, planning and outreach behind the programme’s application for European research funding, which was submitted in October 2026 and is under evaluation.</p>
       </li>
       <li>
-        <p class="project-title">Research programme on AI-assisted adjudication in civil justice <span class="status">(Procedural Law Unit, funding applications in preparation)</span></p>
-        <p class="project-note">I lead the Procedural Law Unit’s team in designing a multi-year research programme on AI-assisted decision-making in civil procedure. I am responsible for the research, planning and outreach behind the programme’s applications to European research funding schemes, which are currently in preparation.</p>
+        <p class="project-title">‘Judgments Without Judging? AI and the Role of Court Administration in Safeguarding Judicial Thinking’ <span class="status">(presented at the 6th Annual Courts and Justice Conference, University of Nicosia, December 2026, working paper in progress)</span></p>
+        <p class="project-note">In this work, I examine which parts of judicial reasoning can be delegated to AI, and the role of court administration in safeguarding the judge’s own thinking.</p>
       </li>
       <li>
-        <p class="project-title">Language-conditioned outcome variation in LLM legal reasoning <span class="status">(empirical study in progress)</span></p>
-        <p class="project-note">Details to follow.</p>
+        <p class="project-title">‘Legal Transplants and Judicial AI Governance: A Critical Review of the Cyprus Guide on Artificial Intelligence for Judges’ <span class="status">(working paper available on <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7772580">SSRN</a>, December 2026)</span></p>
+        <p class="project-note">A critical review of the Cyprus Guide on Artificial Intelligence for Judges, adopted in October 2026 on the model of judicial AI guidance from England and Wales.</p>
       </li>
       </ul>
     </div>
-    <div class="field">
-      <h3 class="field-title">Civil procedure and comparative procedural law<span class="rank">(secondary)</span></h3>
-      <h4 class="field-sub">Background</h4>
-      <p>I came to the subject of comparative civil procedure through my practice as a litigator in Cyprus and, later, through cross-qualifying as a solicitor of England and Wales.</p>
+    <div class="field" id="civil-procedure-and-comparative-procedural-law">
+      <h3 class="field-title">Civil procedure and comparative procedural law</h3>
       <p>In 2023, Cyprus replaced its colonial-era civil procedure rules with an adaptation of the English CPR. My research focuses on this reform, and specifically on:</p>
       <ul class="strands">
         <li>the conditions for the success of the Cypriot CPR 2023 as a legal transplant;</li>
         <li>the overriding objective and its operation in a pre-Woolf procedural culture; and</li>
         <li>the authority of English CPR doctrine in the Cypriot post-reform era.</li>
       </ul>
-      <h4 class="field-sub">Ongoing projects</h4>
+      <h4 class="field-sub">Ongoing research</h4>
       <ul class="projects">
       <li>
-        <p class="project-title">Empirical study of Cypriot procedural reform <span class="status">(in progress)</span></p>
-        <p class="project-note">I am conducting an empirical study of interim applications decided under the Cypriot Civil Procedure Rules 2023, based on a dataset of first-instance decisions. The project is currently at data analysis stage (dataset available on request).</p>
-      </li>
-      <li>
         <p class="project-title"><em>Cypriot Civil Procedure</em> <span class="status">(commentary, N Kyriakides and others eds, Nomiki Bibliothiki 2025)</span></p>
-        <p class="project-note">This is the first scholarly commentary on the new Cypriot Civil Procedure Rules. It is a collaborative work bringing together more than twenty Cypriot academics and practitioners. I wrote the freezing injunctions section of chapter 14, on interim applications and remedies. The commentary is being revised as case law under the new Rules develops.</p>
+        <p class="project-note">The first scholarly commentary on the new Cypriot Civil Procedure Rules, originally published in 2025. I wrote the freezing injunctions section of chapter 14, on interim applications and relief. Our work is currently being revised for a second edition, to bring it in line with the case law developing under the new Rules.</p>
       </li>
       </ul>
     </div>
-    <div class="field">
-      <h3 class="field-title">International commercial arbitration<span class="rank">(secondary)</span></h3>
-      <h4 class="field-sub">Background</h4>
-      <p>Arbitration was the focus of my graduate studies at NYU School of Law, where I followed the Litigation and Arbitration specialisation and wrote my thesis on unilateral arbitration clauses under Professor Franco Ferrari. It has also been part of my practice as a litigator in Cyprus, where I have mainly acted in proceedings for the recognition and enforcement of foreign arbitral awards.</p>
+    <div class="field" id="legal-informatics-and-free-access-to-law">
+      <h3 class="field-title">Legal informatics and free access to law</h3>
+      <p>As the commercial legal market has started to fill with legal AI research tools, I became interested in the legal basis and mandate for the dissemination of legal information in Cyprus. To that end, my research has focused on:</p>
+      <ul class="strands">
+        <li>comparative standards for the publication and dissemination of court judgments across the EU; and</li>
+        <li>the state’s duty to publish judgments, and the effect of selective publication on the development of doctrine.</li>
+      </ul>
+      <h4 class="field-sub">Ongoing research</h4>
+      <ul class="projects">
+      <li>
+        <p class="project-title">Access to legal information in Cyprus <span class="status">(advisory work, Cyprus Bar Association, working paper in progress)</span></p>
+        <p class="project-note">I initiated a comparative study of how all 27 EU Member States publish court judgments, assessing the legal basis, structure and accessibility of each system. The study identified Cyprus as the only Member State with no legal mandate or public body responsible for publishing them. At the Bar’s invitation, I presented it to its Committee on Civil Procedure Rules and Reform in May 2026, and then drafted the Committee’s policy memorandum on reform. A working paper drawing on the study is in progress.</p>
+      </li>
+      </ul>
+    </div>
+    <div class="field" id="international-commercial-arbitration">
+      <h3 class="field-title">International commercial arbitration</h3>
+      <p>Arbitration was the focus of my graduate studies at NYU School of Law, where I followed the Litigation and Arbitration specialisation under Professor Franco Ferrari. It has also been part of my practice as a litigator in Cyprus, where I have mainly acted in proceedings for the recognition and enforcement of foreign arbitral awards.</p>
       <p>My research interests have centred on:</p>
       <ul class="strands">
         <li>the treatment of international instruments (the New York Convention and the UNCITRAL Model Law) in small, post-colonial jurisdictions; and</li>
         <li>empirical analysis of award recognition and enforcement trends across jurisdictions.</li>
       </ul>
-      <h4 class="field-sub">Ongoing projects</h4>
+      <h4 class="field-sub">Ongoing research</h4>
       <ul class="projects">
       <li>
         <p class="project-title">Empirical study of arbitral award enforcement in Cyprus <span class="status">(working paper in preparation)</span></p>
-        <p class="project-note">This is an empirical study of recognition and enforcement applications under the New York Convention before the Cypriot courts, based on a hand-coded dataset of first-instance decisions. Data collection and analysis are complete, and a working paper is in preparation (dataset available on request).</p>
-      </li>
-      </ul>
-    </div>
-    <div class="field">
-      <h3 class="field-title">Legal informatics and free access to law<span class="rank">(secondary)</span></h3>
-      <h4 class="field-sub">Background</h4>
-      <p>I came to this field as a practitioner, through the ordinary difficulty of finding Cypriot case law. No public body in Cyprus publishes court judgments systematically, and access depends largely on CyLaw, a private non-profit platform run under the auspices of the Cyprus Bar Association.</p>
-      <p>My research responds to this gap, and concerns:</p>
-      <ul class="strands">
-        <li>the limited potential for automated processing and analysis of Cypriot case law, and the downstream impact on the development and performance of LLMs for Cypriot law; and</li>
-        <li>on the doctrinal side, frameworks for access to legal information and the state’s role in providing it, and publication bias and its effect on the development of doctrine.</li>
-      </ul>
-      <h4 class="field-sub">Ongoing projects</h4>
-      <ul class="projects">
-      <li>
-        <p class="project-title">Legal information policy in Cyprus <span class="status">(advisory work, Cyprus Bar Association, ongoing)</span></p>
-        <p class="project-note">I conducted an independent comparative study of the legal basis, accessibility and publication channels of court judgments across all 27 EU Member States, aimed at identifying the gaps and risks in the current Cypriot framework. I was invited to present it before the Cyprus Bar Association’s Committee on Civil Procedure Rules and Reform, and to submit a policy memorandum on reform. A working paper drawing on the study is in preparation.</p>
+        <p class="project-note">I designed and hand-coded a dataset of Cypriot first-instance decisions on the recognition and enforcement of arbitral awards under the New York Convention. Using it, I conducted the first national empirical study of enforcement trends in Cyprus. Data collection and analysis are complete, and a working paper is in preparation (dataset available on request).</p>
       </li>
       </ul>
     </div>
